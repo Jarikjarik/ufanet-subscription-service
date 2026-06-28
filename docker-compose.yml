@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: ufanet-postgres
+    environment:
+      POSTGRES_DB: subscriptions_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "15433:5432"
+    volumes:
+      - ufanet_postgres_data:/var/lib/postgresql/data
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: ufanet-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+  redis:
+    image: redis:7
+    container_name: ufanet-redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  ufanet_postgres_data:
