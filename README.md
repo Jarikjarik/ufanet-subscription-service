@@ -1,5 +1,7 @@
 # Ufanet Subscription Service
 
+![Java](https://img.shields.io/badge/Java-21-blue) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.6-brightgreen) ![Gradle](https://img.shields.io/badge/Gradle-Kotlin%20DSL-02303A) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-3--management-FF6600) ![Redis](https://img.shields.io/badge/Redis-7-DC382D) ![Flyway](https://img.shields.io/badge/Flyway-enabled-CC0200) ![JUnit 5](https://img.shields.io/badge/JUnit-5-25A162) ![Mockito](https://img.shields.io/badge/Mockito-unit%20tests-78A641) ![Testcontainers](https://img.shields.io/badge/Testcontainers-integration%20tests-2496ED)
+
 Тестовое задание: сервис управления подписками и кэш-сервис получения информации о пользователе.
 
 Проект реализован как одно Spring Boot приложение, внутри которого логически разделены два сервиса:
